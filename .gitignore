@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Environment & secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Poetry
+# (commit lockfile)
