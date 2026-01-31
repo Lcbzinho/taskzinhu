@@ -24,6 +24,12 @@ Adicionar `rest_framework` em `bookstore/settings.py` dentro de `INSTALLED_APPS`
 poetry run python manage.py runserver
 ```
 
+## Status do Projeto
+- Django e DRF instalados via Poetry
+- `rest_framework` habilitado em `INSTALLED_APPS`
+- Servidor validado com `runserver`
+
+
 ## Git e GitHub
 ```
 git config user.name "Lcbzinho"
