@@ -1,7 +1,7 @@
 [project]
-name = "frmfrm"
+name = "bookstore"
 version = "0.1.0"
-description = ""
+description = "Projeto Django com Django Rest Framework"
 authors = [
     {name = "Lcbzinho",email = "bassanilucas055@gmail.com"}
 ]
